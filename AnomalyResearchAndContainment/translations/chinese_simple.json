@@ -1,5 +1,5 @@
 {
-//该翻译补丁经检查有一处翻译不生效。
+  //该翻译补丁经检查没有任何问题
   "OtherDictionary": {
     "Check Power Status": "检查能源状态",
     "Battery": "电池",
@@ -41,7 +41,7 @@
     "STATUS: Elevator system offline. Residual power routed to anomaly containment systems. Full power required to open doors.": "状态：电梯系统离线。剩余电力已转接至异常体收容系统。解锁舱门需恢复全功率供电。",
     "REQUIREMENT: Four anomaly keys required to unlock elevator access to lower chamber. Key insertion slots detected adjacent to terminal.": "要求：解锁通往下层舱室的电梯需集齐四枚异常密钥。已检测到密钥插槽位于终端旁。",
     "DIRECTORY: Four anomaly chambers registered in ring corridor. Descriptions follow:": "目录：环形走廊内已登记四座异常舱室。描述如下：",
-    "- Chamber where sound loops back unnaturally<br/>\r\n- Chamber containing crystals that bend light<br/>\r\n- Chamber with symbols that respond to observer position<br/>\r\n- Chamber where movement is replayed by a phantom double": "- 声音发生非自然回环的舱室<br/>\r\n- 存放可弯折光线晶体的舱室<br/>\r\n- 符号随观察者位置变化的舱室<br/>\r\n- 行动会被幻影复制品重现的舱室",//翻译文本未生效，猜测原因为原文引用错误
+    "- Chamber where sound loops back unnaturally\u000a      - Chamber containing crystals that bend light\u000a      - Chamber with symbols that respond to observer position\u000a      - Chamber where movement is replayed by a phantom double": "- 声音发生非自然回环的舱室\n\r- 存放可弯折光线晶体的舱室\n\r- 符号随观察者位置变化的舱室\n\r- 行动会被幻影复制品重现的舱室",
 
     //MemoryOrbName.xml
     "Object 005 – Memory Orb": "005号物体——记忆球",
