@@ -57,7 +57,7 @@
 
     //Box.xml
     "PHYLA: We have no classification for this object. It resists analysis. Mass fluctuates. Field containment is holding for now.": "菲拉：我们无法对该物体进行分类。它抗拒一切分析手段，质量还会波动。目前收容立场尚能稳定控制它。",
-    "ASTERA: I’ve designated it as \"The Box\". Anything placed inside becomes inaccessible. Even light does not return.": "阿斯特拉：我将其命名为「立方匣」。任何放入其中的东西都会彻底无法取回，就连光线也无法逃逸。",
+    "ASTERA: I’ve designated it as \"The Box\". Anything placed inside becomes inaccessible. Even light does not return.": "阿斯特拉：我将其命名为“立方匣”。任何放入其中的东西都会彻底无法取回，就连光线也无法逃逸。",
     "ZOSTE: The stasis field is controlled manually from the upper platform. I urge caution. We do not fully understand what this thing does.": "佐斯特：静滞立场由上层平台手动控制。我恳请大家保持谨慎——我们完全不清楚这东西的真正作用。",
     "CARYO: If this ever destabilizes... the consequences might extend beyond this station.": "卡里约：一旦它的状态失控……后果恐怕会波及这座空间站之外。",
 
@@ -83,9 +83,9 @@
 
     //MemoryOrb.xml
     "ASTERA: The Memory Orb responds to nearby life, capturing movement patterns in full detail. It feels similar to the hologram projectors we made, but less anchored.": "阿斯特拉：记忆球会对附近的生命体产生反应，完整捕捉其行动轨迹。它的原理和我们制造的全息投影仪有些相似，但稳定性更差。",
-    "ZOSTE: Once recorded, it can recreate a ghostly version of whoever activated it. The projection mirrors your past steps exactly, down to pressure and timing.": "佐斯特：一旦完成记录，它便能重现激活者的「幻影」。这份投影会精准复刻你过往的每一步行动，就连踩下压力的力度和时机都分毫不差。",
+    "ZOSTE: Once recorded, it can recreate a ghostly version of whoever activated it. The projection mirrors your past steps exactly, down to pressure and timing.": "佐斯特：一旦完成记录，它便能重现激活者的“幻影”。这份投影会精准复刻你过往的每一步行动，就连踩下压力的力度和时机都分毫不差。",
     "ZOSTE: We've rigged the room with two distant pressure plates. A single Nomai can trigger both using the orb if they plan their movements carefully.": "佐斯特：我们在房间里布置了两块相距甚远的压力板。只要精心规划行动路线，单个挪麦人也能借助这枚球体同时触发两块压力板。",
-    "ZOSTE: Synchronization with your past self is the solution to revealing the key.": "佐斯特：与你「过去的自己」同步行动，便是解锁密钥的关键。",
+    "ZOSTE: Synchronization with your past self is the solution to revealing the key.": "佐斯特：与你“过去的自己”同步行动，便是解锁密钥的关键。",
 
     //PrismBloom.xml
     "ASTERA: The Prism Bloom is a group of crystals that scatter and refocus energy beams.": "阿斯特拉：棱镜晶簇是一簇能散射并重新聚焦能量束的晶体。",
@@ -132,7 +132,7 @@
     "Anomaly Station": "异常研究站",
     "Space Station": "空间站",
     "A space station orbiting a planet around a green star.": "一座环绕绿色恒星旁行星运行的空间站。",
-    "This space station is a Nomai anomaly research facility orbiting a planet named Emerald Reverie around a green star called Verdant Beacon.": "这座空间站是挪麦的异常研究设施，环绕名为「翡翠幻梦」的行星运行，而该行星则围绕名为「苍翠信标」的绿色恒星公转。",
+    "This space station is a Nomai anomaly research facility orbiting a planet named Emerald Reverie around a green star called Verdant Beacon.": "这座空间站是挪麦的异常研究设施，环绕名为“翡翠幻梦”的行星运行，而该行星则围绕名为“苍翠信标”的绿色恒星公转。",
     "Observation Dome": "观测穹顶",
     "A domed chamber with panoramic views of space. It contains a warp receiver and a path leading deeper into the station.": "一间拥有全景太空视野的穹顶舱室。内部设有跃迁接收器，还有一条通往空间站深处的通道。",
     "A computer in the dome mentions a dormant elevator system on the lower floor requiring multiple anomaly keys to activate. The key slots are right next to the computer.": "穹顶内的一台终端提及，下层有一套休眠的电梯系统，需多枚异常密钥才能激活。密钥插槽就位于终端旁。",
@@ -146,14 +146,14 @@
     "Echo Cell": "回声立方",
     "Echoing Chamber": "回声舱室",
     "Nomai notes hint at a chamber where sound loops back unnaturally.": "挪麦的笔记提及，有一间舱室中存在非自然回环的声音。",
-    "The Nomai referred to it as the Echo Cell.": "挪麦将其命名为「回声立方」。",
+    "The Nomai referred to it as the Echo Cell.": "挪麦将其命名为“回声立方”。",
     "The Echo Cell is a floating device that records and replays sounds it hears, often with eerie precision.": "回声立方是一台悬浮装置，能记录并重播它接收到的声音，且往往精准得令人不安。",
     "When I remain still, it replays earlier noises from their original positions.": "当我保持静止时，它会从声音的原始位置重播早先的声响。",
     "Solving the sound puzzle in this chamber unlocked an anomaly key.": "解开这间舱室的声音谜题后，我获得了一枚异常密钥。",
     "Runic Wall": "符文墙",
     "Wall of Symbols": "符号之墙",
     "Nomai logs describe symbols that respond to the observer's position.": "挪麦的日志记载了一种会随观察者位置变化的符号。",
-    "The Nomai referred to it as the Runic Wall.": "挪麦将其命名为「符文墙」。",
+    "The Nomai referred to it as the Runic Wall.": "挪麦将其命名为“符文墙”。",
     "This chamber contains six uniquely colored rune panels arranged in a ring. Photographing four of them in the correct order unlocks the mechanism.": "这间舱室里有六块颜色各异的符文面板，呈环形排列。按正确顺序拍摄其中四块面板，即可解锁机关。",
     "If all six aren't visible at once, they swap positions.": "若无法同时看到全部六块面板，它们就会互换位置。",
     "The solution is hidden in the room itself. Clues match the color of the runes and suggest the directional sequence to follow.": "解谜的答案就藏在房间本身。线索与符文的颜色对应，并提示了需要遵循的方向顺序。",
@@ -161,13 +161,13 @@
     "Prism Bloom": "棱镜晶簇",
     "Crystal Light Room": "晶体光室",
     "One chamber is said to contain crystals that bend light.": "据称有一间舱室存放着可弯折光线的晶体。",
-    "The Nomai referred to it as the Prism Bloom.": "挪麦将其命名为「棱镜晶簇」。",
+    "The Nomai referred to it as the Prism Bloom.": "挪麦将其命名为“棱镜晶簇”。",
     "This chamber contains reflective crystals that redirect energy beams. Light interacts with sensors in the room.": "这间舱室里有能反射并改变能量束方向的晶体。光线会与房间内的传感器产生互动。",
     "Aligning the prisms to redirect beams to all sensors unlocked an anomaly key.": "调整棱镜方向，让能量束同时击中所有传感器后，我获得了一枚异常密钥。",
     "Memory Orb": "记忆球",
     "Ghost Playback Room": "幻影回放室",
     "Nomai notes describe a strange orb that replays short bursts of movement like a phantom double.": "挪麦的笔记记载了一种奇特的球体，能像幻影复制品一样重播短时间内的行动。",
-    "The Nomai referred to it as the Memory Orb.": "挪麦将其命名为「记忆球」。",
+    "The Nomai referred to it as the Memory Orb.": "挪麦将其命名为“记忆球”。",
     "This orb records my actions and recreates them as a translucent clone.": "这枚球体能记录我的行动，并生成一个半透明的复制品重现这些行动。",
     "There are two pressure pads on opposite sides of the room, too far apart to activate alone.": "房间两端各有一块压力板，间距过远，无法单人同时触发。",
     "I used the playback to press two pressure pads at once. When both were activated, it revealed an anomaly key.": "我借助回放功能同时踩下了两块压力板。两块面板都激活后，一枚异常密钥出现了。",
@@ -175,7 +175,7 @@
     "Lower Room": "下层舱室",
     "The elevator seems to lead to lower floor.": "这部电梯似乎能通往更低的楼层。",
     "This massive chamber contains a single anomaly: a cube suspended in stasis fields, humming with faint power.": "这间巨大的舱室里只有一个异常体：一枚悬浮在静滞立场中的立方体，正散发着微弱的能量嗡鸣。",
-    "They refer to the cube only as \"Object 003 – The Box\"": "他们仅将这枚立方体称作「003号物体——立方匣」。",
+    "They refer to the cube only as \"Object 003 – The Box\"": "他们仅将这枚立方体称作“003号物体——立方匣”。",
     "A log left by a Nomai researcher warns of activating the containment field.": "一份挪麦研究员留下的日志警示了激活收容立场的风险。",
     "Interacting with the object ends the loop early, returning me to the beginning of the cycle.": "与该物体互动会提前结束时间循环，将我送回周期的起点。"
   }
