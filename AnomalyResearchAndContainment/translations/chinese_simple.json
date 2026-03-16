@@ -1,0 +1,182 @@
+{
+  //该翻译补丁经检查没有任何问题
+  "OtherDictionary": {
+    "Check Power Status": "检查能源状态",
+    "Battery": "电池",
+    "Start Puzzle": "开始解谜",
+    "Key": "异常密钥",
+    "Raise Containment Glass": "升起收容玻璃"
+  },
+
+  "UIDictionary": {
+    "Check Power Status": "检查能源状态",
+    "Battery": "电池",
+    "Start Puzzle": "开始解谜",
+    "Key": "异常密钥",
+    "Raise Containment Glass": "升起收容玻璃",
+
+    //AnomalyStation.json
+    "Anomaly Station": "异常研究站",
+    "Anomaly Echoes": "异常回声",
+    "The Box": "立方匣",
+    "Echo Cell": "回声立方",
+    "Runic Wall": "符文墙",
+    "Prism Bloom": "棱镜晶簇",
+    "Memory Orb": "记忆球",
+    "You sealed yourself inside The Box": "你将自身封闭进了立方匣之中",
+
+    //AnomalyStationWarpPlatform.json
+    "Anomaly Station Warp Platform": "异常研究站跃迁平台",
+
+    //EmeraldReverie.json
+    "Emerald Reverie": "翡翠幻梦",
+
+    //VerdantBeacon.json
+    "Verdant Beacon": "苍翠信标"
+  },
+
+  "DialogueDictionary": {
+    //ObservationDome_Computer.xml
+    "STATUS: This facility is a Nomai anomaly research station in orbit around planetary body: <![CDATA[<color=orange>Emerald Reverie</color>]]>. Primary star: <![CDATA[<color=orange>Verdant Beacon</color>]]>.": "状态：该设施为挪麦异常研究站，环绕行星<![CDATA[<color=orange>翡翠幻梦</color>]]>轨道运行。主恒星：<![CDATA[<color=orange>苍翠信标</color>]]>。",
+    "STATUS: Elevator system offline. Residual power routed to anomaly containment systems. Full power required to open doors.": "状态：电梯系统离线。剩余电力已转接至异常体收容系统。解锁舱门需恢复全功率供电。",
+    "REQUIREMENT: Four anomaly keys required to unlock elevator access to lower chamber. Key insertion slots detected adjacent to terminal.": "要求：解锁通往下层舱室的电梯需集齐四枚异常密钥。已检测到密钥插槽位于终端旁。",
+    "DIRECTORY: Four anomaly chambers registered in ring corridor. Descriptions follow:": "目录：环形走廊内已登记四座异常舱室。描述如下：",
+    "- Chamber where sound loops back unnaturally\u000a      - Chamber containing crystals that bend light\u000a      - Chamber with symbols that respond to observer position\u000a      - Chamber where movement is replayed by a phantom double": "- 声音发生非自然回环的舱室\n\r- 存放可弯折光线晶体的舱室\n\r- 符号随观察者位置变化的舱室\n\r- 行动会被幻影复制品重现的舱室",
+
+    //MemoryOrbName.xml
+    "Object 005 – Memory Orb": "005号物体——记忆球",
+
+    //BoxName.xml
+    "Object 003 – The Box": "003号物体——立方匣",
+
+    //ElevatorNote.xml
+    "ASTERA: The elevator here remains locked. It needs all four chamber keys to activate.": "阿斯特拉：此处的电梯仍处于锁定状态。需集齐四座舱室的密钥才能启动。",
+    "CARYO: Each anomaly room drops a key when their puzzle is solved.": "卡里约：解开每间异常舱室的谜题后，都会出现一枚密钥。",
+    "ASTERA: Once all are inserted, the lower chamber is unlocked.": "阿斯特拉：将所有密钥插入后，下层舱室便会解锁。",
+    "MENIS: Make sure the station is powered. Without power, the elevator won't function.": "梅尼斯：务必保证站内供电正常。没有电力的话，电梯根本无法运作。",
+
+    //Box.xml
+    "PHYLA: We have no classification for this object. It resists analysis. Mass fluctuates. Field containment is holding for now.": "菲拉：我们无法对该物体进行分类。它抗拒一切分析手段，质量还会波动。目前收容立场尚能稳定控制它。",
+    "ASTERA: I’ve designated it as \"The Box\". Anything placed inside becomes inaccessible. Even light does not return.": "阿斯特拉：我将其命名为“立方匣”。任何放入其中的东西都会彻底无法取回，就连光线也无法逃逸。",
+    "ZOSTE: The stasis field is controlled manually from the upper platform. I urge caution. We do not fully understand what this thing does.": "佐斯特：静滞立场由上层平台手动控制。我恳请大家保持谨慎——我们完全不清楚这东西的真正作用。",
+    "CARYO: If this ever destabilizes... the consequences might extend beyond this station.": "卡里约：一旦它的状态失控……后果恐怕会波及这座空间站之外。",
+
+    //AbandonedFacility.xml
+    "PHYLA: We've finished moving most systems to the new orbital station. This facility will no longer be maintained.": "菲拉：我们已将大部分系统迁至新的轨道空间站。这座设施将不再得到维护。",
+    "ZOSTE: The main power cell is still functional. I recommend leaving it behind in case we ever return or another project needs it.": "佐斯特：主能量核心仍能运作。我建议将其留下，以备我们日后返回，或其他项目需要使用。",
+    "CARYO: Agreed. I’ll log its location in case it’s ever needed.": "卡里约：同意。我会记录下它的位置，以防未来有需要。",
+
+    //BatteryLocation.xml
+    "MENIS: If the station’s systems lose power again, we can retrieve the backup battery from the abandoned structure on <![CDATA[<color=orange>Emerald Reverie</color>]]>'s north pole.": "梅尼斯：若站内系统再次断电，我们可前往<![CDATA[<color=orange>翡翠幻梦</color>]]>北极的废弃建筑取回备用电池。",
+    "ASTERA: That old site? The battery should still be functional. We left it behind intentionally.": "阿斯特拉：那个旧站点？电池应该还能正常使用——我们是特意留下它的。",
+    "CARYO: If this station ever falls dormant, the next arrival will know where to look.": "卡里约：倘若这座空间站终有一天停止运转，下一批抵达者会知道该去哪里寻找电池。",
+
+    //EchoCellName.xml
+    "Object 001 – Echo Cell": "001号物体——回声立方",
+
+    //EchoCell.xml
+    "ASTERA: The Echo Cell is a floating cube that echoes sounds.": "阿斯特拉：回声立方是一枚能复刻声音的悬浮立方体。",
+    "MENIS: The floating cube doesn’t just echo. It mimics sounds it has heard, sometimes replaying them from their original location.": "梅尼斯：这枚悬浮立方体不只是简单回声——它会模仿听过的声音，有时还会从声音的原始位置重播。",
+    "MENIS: If you remain still, it mimics the past. If you're moving, it echoes you instead.": "梅尼斯：倘若你保持静止，它会重现过去的声响；倘若你处于移动状态，它便会复刻你的声音。",
+    "MENIS: Four pressure pads are connected to a mechanism. Step on them in the correct sequence.": "梅尼斯：有四块压力板连接着一套机关。需按正确顺序踩下这些压力板。",
+    "MENIS: The Echo Cell will guide you. Match its playback exactly to reveal the key.": "梅尼斯：回声立方会为你指引方向。精准复刻它播放的声音序列，就能解锁密钥。",
+
+    //MemoryOrb.xml
+    "ASTERA: The Memory Orb responds to nearby life, capturing movement patterns in full detail. It feels similar to the hologram projectors we made, but less anchored.": "阿斯特拉：记忆球会对附近的生命体产生反应，完整捕捉其行动轨迹。它的原理和我们制造的全息投影仪有些相似，但稳定性更差。",
+    "ZOSTE: Once recorded, it can recreate a ghostly version of whoever activated it. The projection mirrors your past steps exactly, down to pressure and timing.": "佐斯特：一旦完成记录，它便能重现激活者的“幻影”。这份投影会精准复刻你过往的每一步行动，就连踩下压力的力度和时机都分毫不差。",
+    "ZOSTE: We've rigged the room with two distant pressure plates. A single Nomai can trigger both using the orb if they plan their movements carefully.": "佐斯特：我们在房间里布置了两块相距甚远的压力板。只要精心规划行动路线，单个挪麦人也能借助这枚球体同时触发两块压力板。",
+    "ZOSTE: Synchronization with your past self is the solution to revealing the key.": "佐斯特：与你“过去的自己”同步行动，便是解锁密钥的关键。",
+
+    //PrismBloom.xml
+    "ASTERA: The Prism Bloom is a group of crystals that scatter and refocus energy beams.": "阿斯特拉：棱镜晶簇是一簇能散射并重新聚焦能量束的晶体。",
+    "CARYO: They behave like lenses, not mere crystals.": "卡里约：它们的作用更接近透镜，而非普通的晶体。",
+    "CARYO: I've rigged the room with light sensors on the left and right. When both are activated simultaneously, the mechanism should release the key.": "卡里约：我在房间左右两侧都安装了光感传感器。当两侧传感器同时被激活时，机关便会释放密钥。",
+    "CARYO: The center crystals splits the light in two. You'll need to rotate each prism carefully to succeed.": "卡里约：中央的晶体会将光线一分为二。你需要小心旋转每一枚棱镜，才能达成目标。",
+
+    //RunicWall.xml
+    "ASTERA: These Runic Walls shift based on the observer’s location. They resist static capture but react to photos.": "阿斯特拉：这些符文墙会随观察者的位置发生位移。它们无法被静态捕捉，但会对摄影行为产生反应。",
+    "PHYLA: All six runes are marked with a color. Photograph four of the runes in the correct order to unlock the key.": "菲拉：六枚符文均带有颜色标记。按正确顺序拍摄其中四枚符文，即可解锁密钥。",
+    "PHYLA: You must photograph them separately. Other runes cannot be in the same photo or the puzzle could fail.": "菲拉：必须单独拍摄每一枚符文——照片中不能出现其他符文，否则谜题会判定失败。",
+    "PHYLA: The pattern is embedded within this room. Find the clues and you'll know the color pattern to follow.": "菲拉：解谜的序列就隐藏在这间舱室里。找到线索，你就能知晓需要遵循的颜色顺序。",
+
+    //WarpStation.xml
+    "ZOSTE: The warp transmitter here syncs with a station near that green star. I believe the warp is dependent on this hub’s power grid.": "佐斯特：此处的跃迁发射器与那颗绿色恒星旁的空间站同步。我推测跃迁功能依赖于这座枢纽的电网供电。",
+
+    //PrismBloomName.xml
+    "Object 004 – Prism Bloom": "004号物体——棱镜晶簇",
+
+    //RunicWallName.xml
+    "Object 002 – Runic Wall": "002号物体——符文墙"
+  },
+
+  "ShipLogDictionary": {
+    //EmeraldReverie.xml
+    "Emerald Reverie": "翡翠幻梦",
+    "Lonely Planet": "孤寂行星",
+    "A lonely planet in orbit around the green star. From a distance, it appears calm and featureless.": "一颗环绕绿色恒星运行的孤寂行星。从远处望去，它显得平静而毫无特征。",
+    "A lonely planet in orbit around the green star. It has a small structure on its north pole.": "一颗环绕绿色恒星运行的孤寂行星。其北极处有一座小型建筑。",
+    "Abandoned Faciilty": "废弃设施",
+    "Battery Location": "电池位置",
+    "A Nomai log on the space station mentions there is an abandoned facility on the planet's north pole that contains a battery.": "空间站的一份挪麦日志提及，这颗行星的北极有一座废弃设施，其中存放着一枚电池。",
+    "There is indeed an abandoned Nomai structure on the planet’s surface. It is dark, but a functional battery rests between supply crates.": "这颗行星的地表上确实有一座废弃的挪麦建筑。内部一片漆黑，但在补给箱之间放着一枚仍能运作的电池。",
+
+    //VerdantBeacon.xml
+    "Verdant Beacon": "苍翠信标",
+    "This green star casts an ethereal light across the surrounding system. Its color is unusual, but no signs of Nomai activity or structural anomalies have been detected in its vicinity.": "这颗绿色恒星向周遭星系投射着缥缈的光芒。它的颜色虽异于寻常，但在其周边未检测到任何挪麦活动或结构异常的迹象。",
+
+    //AnomalyStation.xml
+    "Station Warp Platform": "空间站跃迁平台",
+    "Warp Platform": "跃迁平台",
+    "I found a Nomai warp transmitter on the central station's platform. The platform points towards a distant green star.": "我在中央空间站的平台上发现了一台挪麦跃迁发射器。这座平台正指向远方的一颗绿色恒星。",
+    "The warp transmitter connects the central station's platform to a space station.": "这台跃迁发射器将中央空间站的平台与另一座空间站相连。",
+    "Anomaly Station": "异常研究站",
+    "Space Station": "空间站",
+    "A space station orbiting a planet around a green star.": "一座环绕绿色恒星旁行星运行的空间站。",
+    "This space station is a Nomai anomaly research facility orbiting a planet named Emerald Reverie around a green star called Verdant Beacon.": "这座空间站是挪麦的异常研究设施，环绕名为“翡翠幻梦”的行星运行，而该行星则围绕名为“苍翠信标”的绿色恒星公转。",
+    "Observation Dome": "观测穹顶",
+    "A domed chamber with panoramic views of space. It contains a warp receiver and a path leading deeper into the station.": "一间拥有全景太空视野的穹顶舱室。内部设有跃迁接收器，还有一条通往空间站深处的通道。",
+    "A computer in the dome mentions a dormant elevator system on the lower floor requiring multiple anomaly keys to activate. The key slots are right next to the computer.": "穹顶内的一台终端提及，下层有一套休眠的电梯系统，需多枚异常密钥才能激活。密钥插槽就位于终端旁。",
+    "A computer in the dome lists four anomaly chambers connected to the station’s ring corridor. Each chamber is said to contain a key that unlocks the elevator system.": "穹顶内的一台终端列出了四座与空间站环形走廊相连的异常舱室。据称每间舱室都藏有一枚解锁电梯系统的密钥。",
+    "Elevator Chamber": "电梯舱室",
+    "The central chamber contains an inactive elevator pad.": "中央舱室内有一块未激活的电梯平台。",
+    "A Nomai log suggests that inserting four anomaly keys will activate the elevator to a lower chamber.": "一份挪麦日志显示，插入四枚异常密钥即可激活通往下层舱室的电梯。",
+    "Each of the four anomaly chambers contains a unique puzzle. Solving one causes a key to emerge, which may be part of the security system for this station.": "四座异常舱室各设有一道独特的谜题。解开谜题后会出现一枚密钥，这应当是空间站安防系统的一部分。",
+    "The station must be powered for the elevator to work.": "空间站必须保持供电，电梯才能正常运作。",
+    "I used the elevator to descend to a sealed chamber below the station once the anomaly keys were gathered.": "集齐所有异常密钥后，我乘电梯抵达了空间站下方的密封舱室。",
+    "Echo Cell": "回声立方",
+    "Echoing Chamber": "回声舱室",
+    "Nomai notes hint at a chamber where sound loops back unnaturally.": "挪麦的笔记提及，有一间舱室中存在非自然回环的声音。",
+    "The Nomai referred to it as the Echo Cell.": "挪麦将其命名为“回声立方”。",
+    "The Echo Cell is a floating device that records and replays sounds it hears, often with eerie precision.": "回声立方是一台悬浮装置，能记录并重播它接收到的声音，且往往精准得令人不安。",
+    "When I remain still, it replays earlier noises from their original positions.": "当我保持静止时，它会从声音的原始位置重播早先的声响。",
+    "Solving the sound puzzle in this chamber unlocked an anomaly key.": "解开这间舱室的声音谜题后，我获得了一枚异常密钥。",
+    "Runic Wall": "符文墙",
+    "Wall of Symbols": "符号之墙",
+    "Nomai logs describe symbols that respond to the observer's position.": "挪麦的日志记载了一种会随观察者位置变化的符号。",
+    "The Nomai referred to it as the Runic Wall.": "挪麦将其命名为“符文墙”。",
+    "This chamber contains six uniquely colored rune panels arranged in a ring. Photographing four of them in the correct order unlocks the mechanism.": "这间舱室里有六块颜色各异的符文面板，呈环形排列。按正确顺序拍摄其中四块面板，即可解锁机关。",
+    "If all six aren't visible at once, they swap positions.": "若无法同时看到全部六块面板，它们就会互换位置。",
+    "The solution is hidden in the room itself. Clues match the color of the runes and suggest the directional sequence to follow.": "解谜的答案就藏在房间本身。线索与符文的颜色对应，并提示了需要遵循的方向顺序。",
+    "Photographing four in the correct color sequence unlocked the key.": "按正确的颜色顺序拍摄四块符文面板后，我解锁了密钥。",
+    "Prism Bloom": "棱镜晶簇",
+    "Crystal Light Room": "晶体光室",
+    "One chamber is said to contain crystals that bend light.": "据称有一间舱室存放着可弯折光线的晶体。",
+    "The Nomai referred to it as the Prism Bloom.": "挪麦将其命名为“棱镜晶簇”。",
+    "This chamber contains reflective crystals that redirect energy beams. Light interacts with sensors in the room.": "这间舱室里有能反射并改变能量束方向的晶体。光线会与房间内的传感器产生互动。",
+    "Aligning the prisms to redirect beams to all sensors unlocked an anomaly key.": "调整棱镜方向，让能量束同时击中所有传感器后，我获得了一枚异常密钥。",
+    "Memory Orb": "记忆球",
+    "Ghost Playback Room": "幻影回放室",
+    "Nomai notes describe a strange orb that replays short bursts of movement like a phantom double.": "挪麦的笔记记载了一种奇特的球体，能像幻影复制品一样重播短时间内的行动。",
+    "The Nomai referred to it as the Memory Orb.": "挪麦将其命名为“记忆球”。",
+    "This orb records my actions and recreates them as a translucent clone.": "这枚球体能记录我的行动，并生成一个半透明的复制品重现这些行动。",
+    "There are two pressure pads on opposite sides of the room, too far apart to activate alone.": "房间两端各有一块压力板，间距过远，无法单人同时触发。",
+    "I used the playback to press two pressure pads at once. When both were activated, it revealed an anomaly key.": "我借助回放功能同时踩下了两块压力板。两块面板都激活后，一枚异常密钥出现了。",
+    "Containment Chamber": "收容舱室",
+    "Lower Room": "下层舱室",
+    "The elevator seems to lead to lower floor.": "这部电梯似乎能通往更低的楼层。",
+    "This massive chamber contains a single anomaly: a cube suspended in stasis fields, humming with faint power.": "这间巨大的舱室里只有一个异常体：一枚悬浮在静滞立场中的立方体，正散发着微弱的能量嗡鸣。",
+    "They refer to the cube only as \"Object 003 – The Box\"": "他们仅将这枚立方体称作“003号物体——立方匣”。",
+    "A log left by a Nomai researcher warns of activating the containment field.": "一份挪麦研究员留下的日志警示了激活收容立场的风险。",
+    "Interacting with the object ends the loop early, returning me to the beginning of the cycle.": "与该物体互动会提前结束时间循环，将我送回周期的起点。"
+  }
+}
